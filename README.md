@@ -33,4 +33,3 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jolie-pavan-7871272ab)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pavanjolie@gmail.com)
 
-[![Codie](https://playcodie.pavanjolie.workers.dev/badge/Joliepavan.svg)](https://playcodie.pavanjolie.workers.dev)
